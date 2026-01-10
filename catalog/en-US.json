@@ -1,0 +1,17 @@
+{
+  "billing.title": "Billing & invoices",
+  "billing.invoice_due": "Invoice {number} is due on {date}",
+  "billing.payment_method": "Payment method",
+  "billing.autopay_notice": "Auto-pay will charge {amount} on {date}",
+  "billing.refund_policy": "Refunds are processed within {days} business days",
+  "sso.signin_prompt": "Sign in with your company account",
+  "sso.mfa_required": "Enter the {digits}-digit code from your authenticator",
+  "sso.session_expired": "Your session expired. Sign in again.",
+  "sso.domain_hint": "Use your work email, e.g. {example}",
+  "audit.export_ready": "Your audit export {id} is ready to download",
+  "audit.retention": "Exports are kept for {days} days",
+  "audit.export_failed": "Export failed after {attempts} attempts. Try again later.",
+  "widgets.empty_state": "Nothing here yet",
+  "widgets.add_widget": "Add widget",
+  "widgets.error": "Could not load widgets ({code})"
+}

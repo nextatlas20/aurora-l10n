@@ -1,0 +1,20 @@
+{
+  "milestone": "2026-Q1",
+  "features": [
+    {
+      "id": "billing-portal",
+      "key_prefix": "billing."
+    },
+    {
+      "id": "sso-login",
+      "key_prefix": "sso."
+    },
+    {
+      "id": "audit-export",
+      "key_prefix": "audit."
+    }
+  ],
+  "out_of_scope_prefixes": [
+    "widgets."
+  ]
+}
