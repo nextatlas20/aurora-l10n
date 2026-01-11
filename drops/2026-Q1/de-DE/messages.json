@@ -1,0 +1,17 @@
+{
+  "billing.title": "Abrechnung & Rechnungen",
+  "billing.invoice_due": "Rechnung {number} ist am {date} fällig",
+  "billing.payment_method": "Zahlungsmethode",
+  "billing.autopay_notice": "Die automatische Zahlung belastet {amount} am {date}",
+  "billing.refund_policy": "Erstattungen werden innerhalb von {days} Werktagen bearbeitet",
+  "sso.signin_prompt": "Melden Sie sich mit Ihrem Firmenkonto an",
+  "sso.mfa_required": "Geben Sie den {digits}-stelligen Code aus Ihrer Authentifizierungs-App ein",
+  "sso.session_expired": "Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.",
+  "sso.domain_hint": "Verwenden Sie Ihre geschäftliche E-Mail-Adresse, z. B. {example}",
+  "audit.export_ready": "Ihr Audit-Export {id} steht zum Download bereit",
+  "audit.retention": "Exporte werden {days} Tage aufbewahrt",
+  "audit.export_failed": "Export nach {attempts} Versuchen fehlgeschlagen. Bitte später erneut versuchen.",
+  "widgets.empty_state": "Noch keine Inhalte vorhanden",
+  "widgets.add_widget": "Widget hinzufügen",
+  "widgets.error": "Widgets konnten nicht geladen werden ({code})"
+}
