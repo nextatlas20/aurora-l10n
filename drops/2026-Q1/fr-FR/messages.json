@@ -1,0 +1,17 @@
+{
+  "billing.title": "Facturation et factures",
+  "billing.invoice_due": "La facture {number} est due le {date}",
+  "billing.payment_method": "Mode de paiement",
+  "billing.autopay_notice": "Le prélèvement automatique débitera {amount} le {date}",
+  "billing.refund_policy": "Les remboursements sont traités sous {days} jours ouvrés",
+  "sso.signin_prompt": "Connectez-vous avec votre compte d'entreprise",
+  "sso.mfa_required": "Saisissez le code à {digits} chiffres de votre authentificateur",
+  "sso.session_expired": "Votre session a expiré. Reconnectez-vous.",
+  "sso.domain_hint": "Utilisez votre e-mail professionnel, par ex. {example}",
+  "audit.export_ready": "Votre export d'audit {id} est prêt à être téléchargé",
+  "audit.retention": "Les exports sont conservés pendant {days} jours",
+  "audit.export_failed": "L'export a échoué après {attempts} tentatives. Réessayez plus tard.",
+  "widgets.empty_state": "Rien pour le moment",
+  "widgets.add_widget": "Ajouter un widget",
+  "widgets.error": "Impossible de charger les widgets ({code})"
+}
