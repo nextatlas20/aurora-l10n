@@ -1,0 +1,16 @@
+{
+  "billing.title": "請求と請求書",
+  "billing.invoice_due": "請求書 {number} の支払期限は {date} です",
+  "billing.payment_method": "支払方法",
+  "billing.refund_policy": "返金は {days} 営業日以内に処理されます",
+  "sso.signin_prompt": "会社のアカウントでサインインしてください",
+  "sso.mfa_required": "認証アプリのコードを入力してください",
+  "sso.session_expired": "セッションの有効期限が切れました。もう一度サインインしてください。",
+  "sso.domain_hint": "会社のメールアドレスを使用してください（例: {example}）",
+  "audit.export_ready": "監査エクスポート {id} のダウンロード準備ができました",
+  "audit.retention": "エクスポートは {days} 日間保存されます",
+  "audit.export_failed": "{attempts} 回試行しましたがエクスポートに失敗しました。後でもう一度お試しください。",
+  "widgets.empty_state": "まだ何もありません",
+  "widgets.add_widget": "ウィジェットを追加",
+  "widgets.error": "ウィジェットを読み込めませんでした（{code}）"
+}
