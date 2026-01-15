@@ -1,0 +1,17 @@
+{
+  "billing.title": "Facturatie en facturen",
+  "billing.invoice_due": "Factuur {number} moet op {date} betaald zijn",
+  "billing.payment_method": "Betaalmethode",
+  "billing.autopay_notice": "Automatische betaling int {amount} op {date}",
+  "billing.refund_policy": "Terugbetalingen worden binnen {days} werkdagen verwerkt",
+  "sso.signin_prompt": "Log in met je bedrijfsaccount",
+  "sso.mfa_required": "Voer de {digits}-cijferige code uit je authenticator in",
+  "sso.session_expired": "Je sessie is verlopen. Log opnieuw in.",
+  "sso.domain_hint": "Gebruik je zakelijke e-mailadres, bijv. {example}",
+  "audit.export_ready": "Je audit-export {id} staat klaar om te downloaden",
+  "audit.retention": "Exports worden {days} dagen bewaard",
+  "audit.export_failed": "Export mislukt na {attempts} pogingen. Probeer het later opnieuw.",
+  "widgets.empty_state": "Nog niets hier",
+  "widgets.add_widget": "Widget toevoegen",
+  "widgets.error": "Widgets konden niet worden geladen ({code})"
+}
