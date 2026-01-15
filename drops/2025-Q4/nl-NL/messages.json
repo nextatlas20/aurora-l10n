@@ -1,0 +1,7 @@
+{
+  "billing.title": "Facturatie",
+  "billing.payment_method": "Betaalmethode",
+  "sso.signin_prompt": "Log in met je account",
+  "sso.session_expired": "Je sessie is verlopen.",
+  "widgets.empty_state": "Nog niets hier"
+}
