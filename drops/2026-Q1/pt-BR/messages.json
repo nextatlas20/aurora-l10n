@@ -1,0 +1,16 @@
+{
+  "billing.title": "Cobrança e faturas",
+  "billing.invoice_due": "A fatura {number} vence em breve",
+  "billing.payment_method": "Forma de pagamento",
+  "billing.autopay_notice": "O pagamento automático cobrará {amount} em {date}",
+  "billing.refund_policy": "Os reembolsos são processados em até {days} dias úteis",
+  "sso.signin_prompt": "Entre com sua conta corporativa",
+  "sso.mfa_required": "Digite o código de {digits} dígitos do seu autenticador",
+  "sso.session_expired": "Sua sessão expirou. Entre novamente.",
+  "sso.domain_hint": "Use seu e-mail de trabalho, por exemplo {example}",
+  "audit.export_ready": "Sua exportação de auditoria {id} está pronta para download",
+  "billing.new_feature_banner": "Novidade: central de cobrança renovada",
+  "widgets.empty_state": "Nada por aqui ainda",
+  "widgets.add_widget": "Adicionar widget",
+  "widgets.error": "Não foi possível carregar os widgets ({code})"
+}
