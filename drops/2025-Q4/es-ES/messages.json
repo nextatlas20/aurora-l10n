@@ -1,0 +1,7 @@
+{
+  "billing.title": "Facturación y facturas",
+  "billing.payment_method": "Método de pago",
+  "sso.signin_prompt": "Inicia sesión con tu cuenta de empresa",
+  "sso.session_expired": "Tu sesión ha caducado.",
+  "widgets.empty_state": "Todavía no hay nada"
+}
