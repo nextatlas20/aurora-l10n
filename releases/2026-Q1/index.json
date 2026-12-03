@@ -1,0 +1,15 @@
+{
+  "milestone": "2026-Q1",
+  "approved_locales": [
+    {
+      "locale": "de-DE",
+      "coverage": 100,
+      "reviewer": "Jonas Weber"
+    },
+    {
+      "locale": "nl-NL",
+      "coverage": 100,
+      "reviewer": "Sanne de Vries"
+    }
+  ]
+}
